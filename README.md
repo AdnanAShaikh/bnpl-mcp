@@ -5,6 +5,7 @@ answer questions about a BNPL merchant's or buyer's data — orders, products,
 buyers, marketplace — **without opening the web app**.
 
 It does not touch the database. Every tool calls the existing `bnpl-server`
+
 REST API with a **personal access token (PAT)**, so all identity and role
 scoping on the server is reused. The server only accepts a PAT on `GET`
 requests, so this connector cannot change anything.
